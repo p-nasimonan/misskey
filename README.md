@@ -1,3 +1,7 @@
+# 絵文字を簡単に使えるようかんのみすきー(予定）
+
+
+↓ぶいみみリレーをよりよく使えるために以下のフォークをしています。↓
 # Anatawa12's fork of Misskey
 
 This is anatawa12's fork of Misskey.
